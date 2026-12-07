@@ -1,3 +1,6 @@
+Mattia Mariani - MSc Applied Economics and Finance, CBS
+
+
 # Fed–ECB Policy Divergence Strategy: Taylor-Rule Gaps in Rates and FX
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gabsmm18/fed-ecb-policy-divergence-strategy/blob/main/notebooks/fed_vs_ecb_taylor.ipynb)
@@ -244,8 +247,6 @@ The market prices the Fed roughly in line with its rule. It prices the ECB about
 - **Fixed $`r^*`$**, while the neutral rate is likely time-varying.
 - **Revised data**, not real-time vintages. ALFRED vintages for the US would remove this bias.
 - **Euro "risk-free" yield = AAA curve**, not a single sovereign or €STR swaps. The tradable instrument would be Schatz futures or 2y €STR swaps.
-- The **spread trade is not DV01-matched** (both legs are 2-year bonds, so the mismatch is small).
-- **Costs** are a flat 1bp per unit of turnover. No financing spreads or futures roll.
 
 ## 7. Extensions
 
@@ -254,27 +255,7 @@ The market prices the Fed roughly in line with its rule. It prices the ECB about
 - Replace the rule with market-implied policy paths (OIS forwards vs. rule-implied path).
 - Feed the signal into an automated weekly strategist monitor.
 
----
 
-## Repository structure
-
-```
-├── notebooks/
-│   └── fed_vs_ecb_taylor.ipynb   # full analysis, executed, runs end-to-end on Colab
-├── src/
-│   └── fed_ecb.py                # data download, Taylor rules, signals, backtest, statistics
-├── figures/
-│   ├── taylor_fed_ecb.png
-│   └── cumulative_returns.png
-├── requirements.txt
-└── README.md
-```
-
-## How to run
-
-1. Open the notebook in Colab with the badge at the top.
-2. Get a free FRED API key ([fred.stlouisfed.org](https://fred.stlouisfed.org/docs/api/api_key.html)). Store it in Colab **Secrets** as `FRED_API_KEY` with *Notebook access* enabled.
-3. `Runtime → Run all`. ECB data need no key. Downloads are cached in `data_cache/`.
 
 ## Related projects
 
@@ -290,6 +271,3 @@ The market prices the Fed roughly in line with its rule. It prices the ECB about
 - Molodtsova, T., Papell, D. (2009). *Out-of-sample exchange rate predictability with Taylor rule fundamentals.* Journal of International Economics, 77.
 - Holston, K., Laubach, T., Williams, J. C. (2017). *Measuring the natural rate of interest: international trends and determinants.* Journal of International Economics, 108.
 
----
-
-*Mattia Mariani · MSc Applied Economics and Finance, Copenhagen Business School*
